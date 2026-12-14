@@ -123,3 +123,13 @@ store.js (数据层，唯一访问 localStorage 处)
 - 提醒：开关 + 时间 pill 增删（≤10）、开关请求通知权限
 - 四态：加载骨架屏 / 空状态引导 / 存储报错横幅 / 撤销禁用态 全通过 Playwright 用例
 - 数据：刷新页面后记录保留（localStorage 持久化）
+
+## 10. 部署（阶段⑤）
+
+- **本地使用**：双击 `index.html`，或 `npm run serve`（需先 `npm i -D http-server`）后访问 http://localhost:8080
+- **线上部署**：纯静态，无构建步骤，托管平台直接以项目根目录为发布目录：
+  - Vercel：Import Git Repo → 无需 build 命令、输出目录留空（默认根目录）
+  - Netlify：Import Git Repo → Build command 留空、Publish directory 填 `.`
+- **无需环境变量**（无第三方 API、无密钥）
+- **测试**：`npm test`（Playwright，23 个用例，覆盖四态）
+

@@ -7,17 +7,15 @@
 
 ## 当前阶段
 
-- [x] 阶段① 产品定位 —— **已通过**（`prd.md` → 已迁移 `docs/PRD.md`）
-- [x] 阶段② 视觉设计 —— **已通过**
-  - `superidol的笑容-视觉规范.md`（token/色板/组件）
-  - Pixso 三页视觉稿 + 本地导出 PNG
-  - 可交互 Demo 已验证后丢弃
-- [x] 阶段③ docs 固化 —— **已通过**
-  - `docs/PRD.md`（迁移）+ `docs/DESIGN.md` + `docs/ARCHITECTURE.md`
-  - 无环境变量，故无 `.env.example`
-- [ ] 阶段④ 开发迭代 —— **进行中**
-- [ ] 阶段⑤ 部署上线
+- [x] 阶段① 产品定位 —— **已通过**（`prd.md` → 迁移 `docs/PRD.md`）
+- [x] 阶段② 视觉设计 —— **已通过**（视觉规范 + Pixso 视觉稿 + Demo 已验证后丢弃）
+- [x] 阶段③ docs 固化 —— **已通过**（PRD/DESIGN/ARCHITECTURE）
+- [x] 阶段④ 开发迭代 —— **已通过**（5 模块，23 e2e 用例全过，TODO 清空）
+- [ ] 阶段⑤ 部署上线 —— **进行中**
+  - ✅ 文档反扫（ARCHITECTURE 补部署章节）+ README 已生成
+  - ⏳ 待用户操作：GitHub 建仓 + Vercel/Netlify 托管（需账号授权）
 
 ## 下次入口
 
-阶段④第 0 步「环境与测试基建」：按 `docs/ARCHITECTURE.md` 建 `index.html` + `css/style.css` + `js/{store,ui,app}.js`，装 Playwright 建 `tests/`，跑通首个冒烟用例后再拆 TODO.md 逐模块迭代。
+阶段⑤ 收尾：用户完成线上部署后，把线上 URL 告诉我，我回写 README/STATE 并做最终 commit。
+（可选）后续迭代：数据导出/导入、周月趋势图、自定义皮肤（PRD 未来规划项）。
