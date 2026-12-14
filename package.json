@@ -1,0 +1,13 @@
+{
+  "name": "superidol-smile",
+  "version": "1.0.0",
+  "description": "superidol的笑容 —— 饮水打卡记录 Web 单页（纯本地）",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "serve": "npx http-server -p 8080 -c-1 ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
